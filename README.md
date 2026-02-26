@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartSpend AI 🚀
 ### The Autonomous Intelligence Layer for the UPI Generation
 
@@ -17,3 +18,7 @@
 ## 🚀 Impact
 * [cite_start]Increases financial literacy for the "Bottom of the Pyramid"[cite: 90].
 * [cite_start]Reduces the ₹1,200+ monthly "invisible loss" from untracked small payments[cite: 31].
+=======
+# smartspend
+SmartSpend – AI-powered financial assistant prototype with real-time balance tracking and predictive insights
+>>>>>>> 49f5cd2444e641b144007e749ccb431c1e5a760c
