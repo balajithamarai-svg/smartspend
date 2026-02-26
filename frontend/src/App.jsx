@@ -19,7 +19,7 @@ const simulatePayment = async (name, amount) => {
 
 try {
 
-const res = await fetch("http://localhost:5000/api/webhook/upi", {
+const res = await fetch("https://smartspend-api-l7bn.onrender.com/api/webhook/upi", {
 
 method: "POST",
 
