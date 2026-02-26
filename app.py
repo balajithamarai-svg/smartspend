@@ -155,4 +155,5 @@ if __name__ == '__main__':
         print("Database ready")
 
 
-    app.run(debug=True, port=5000)
+import os
+app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
